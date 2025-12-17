@@ -23,7 +23,7 @@ classifiers = [
 ]
 keywords = ["utilities", "common", "helpers", "tools"]
 dependencies = [
-    # Add your runtime dependencies here
+    "boto3>=1.26.0",
 ]
 
 [project.optional-dependencies]
