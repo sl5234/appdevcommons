@@ -70,6 +70,11 @@ import appdevcommons
 To build the package:
 
 ```bash
+# Clean previous builds (important to avoid uploading old versions)
+rm -rf dist/ build/
+find . -type d -name "*.egg-info" -exec rm -rf {} + 2>/dev/null || true
+
+# Build the package
 python -m build
 ```
 
