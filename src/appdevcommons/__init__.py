@@ -3,3 +3,7 @@ AppDevCommons - A collection of common utilities and functionalities for Python 
 """
 
 __version__ = "0.1.0"
+
+from appdevcommons.unique_id import UniqueIdGenerator
+
+__all__ = ["UniqueIdGenerator"]
