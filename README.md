@@ -20,6 +20,24 @@ pip install git+https://github.com/sl5234/AppDevCommons.git
 from appdevcommons import HashGenerator, KMSEncryptor, UniqueIdGenerator, get_logger
 ```
 
+## Tavily web search (optional)
+
+Install the extra to get the Tavily client:
+
+```bash
+pip install "appdevcommons[tavily]"
+```
+
+```python
+from tavily import TavilyClient
+
+from appdevcommons.services import TavilyService
+
+client = TavilyClient(api_key="...")
+results = TavilyService.search("latest AI news", client, max_results=5)
+page_markdown = TavilyService.extract("https://example.com", client)
+```
+
 ## Logging
 
 Structured JSON logging built on Python's standard `logging` module. Every line
@@ -233,7 +251,7 @@ docs if a command you need loses access.
 
 ## Development
 
-See [DEVELOPMENT.md](DEVELOPMENT.md).
+See [DEVELOPMENT.md](https://github.com/sl5234/AppDevCommons/blob/main/DEVELOPMENT.md).
 
 ## License
 

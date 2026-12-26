@@ -18,5 +18,5 @@ build>=0.10.0
 twine>=4.0.0
 
 # Install the package in editable mode
--e .
+-e ".[tavily]"
 
