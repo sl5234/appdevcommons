@@ -4,7 +4,7 @@ from unittest.mock import MagicMock
 
 import pytest
 
-from appdevcommons import TavilyService
+from appdevcommons.services import TavilyService
 
 
 class TestTavilyServiceSearch:
@@ -72,9 +72,7 @@ class TestTavilyServiceExtract:
         result = TavilyService.extract("https://example.com", tavily_client)
 
         assert result == "# Page content"
-        tavily_client.extract.assert_called_once_with(
-            urls="https://example.com", format="markdown"
-        )
+        tavily_client.extract.assert_called_once_with(urls="https://example.com", format="markdown")
 
     def test_extract_raises_when_no_results_with_failure_reason(self):
         """Test that extract raises RuntimeError with the failure reason when present."""

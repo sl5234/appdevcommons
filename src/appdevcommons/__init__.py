@@ -2,7 +2,7 @@
 AppDevCommons - A collection of common utilities and functionalities for Python applications.
 """
 
-__version__ = "0.1.2"
+__version__ = "0.2.0"
 
 from appdevcommons.hash_generator import HashGenerator
 from appdevcommons.kms_encryptor import KMSEncryptor
@@ -21,7 +21,6 @@ from appdevcommons.logger import (
     shutdown_logging,
     trace_context,
 )
-from appdevcommons.services import TavilyService
 from appdevcommons.unique_id import UniqueIdGenerator
 
 __all__ = [
@@ -30,7 +29,6 @@ __all__ = [
     "KMSEncryptor",
     "LogConfig",
     "LogMode",
-    "TavilyService",
     "UniqueIdGenerator",
     "bind_context",
     "cleanup_expired_traces",
