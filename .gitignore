@@ -134,3 +134,6 @@ dmypy.json
 *.pyc
 .pytest_cache/
 
+
+# Logs written by appdevcommons logger
+logs/
