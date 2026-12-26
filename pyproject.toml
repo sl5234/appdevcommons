@@ -24,6 +24,7 @@ classifiers = [
 keywords = ["utilities", "common", "helpers", "tools"]
 dependencies = [
     "boto3>=1.26.0",
+    "tavily-python>=0.5.0",
 ]
 
 [project.optional-dependencies]

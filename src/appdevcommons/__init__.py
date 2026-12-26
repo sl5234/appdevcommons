@@ -6,6 +6,7 @@ __version__ = "0.1.2"
 
 from appdevcommons.hash_generator import HashGenerator
 from appdevcommons.kms_encryptor import KMSEncryptor
+from appdevcommons.services import TavilyService
 from appdevcommons.unique_id import UniqueIdGenerator
 
-__all__ = ["HashGenerator", "KMSEncryptor", "UniqueIdGenerator"]
+__all__ = ["HashGenerator", "KMSEncryptor", "TavilyService", "UniqueIdGenerator"]
