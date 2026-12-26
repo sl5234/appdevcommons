@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(**/logs/sensitive/**)",
+      "Bash(cat *logs/sensitive*)",
+      "Bash(head *logs/sensitive*)",
+      "Bash(tail *logs/sensitive*)",
+      "Bash(grep *logs/sensitive*)",
+      "Bash(less *logs/sensitive*)"
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "allowUnsandboxedCommands": false,
+    "filesystem": {
+      "denyRead": ["logs/sensitive"]
+    },
+    "network": {
+      "allowedDomains": [
+        "github.com",
+        "pypi.org",
+        "files.pythonhosted.org",
+        "upload.pypi.org"
+      ]
+    }
+  }
+}
